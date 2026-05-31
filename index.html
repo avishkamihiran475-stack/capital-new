@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Capital Resort Inn - Luxury boutique hotel in Monaragala, Sri Lanka. Experience world-class hospitality, elegant accommodations, and stunning natural surroundings.">
+    <meta name="keywords" content="luxury hotel, Sri Lanka, Monaragala, boutique resort, accommodation, spa, pool">
+    <meta name="author" content="Capital Resort Inn">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Capital Resort Inn | Luxury Boutique Hotel in Monaragala, Sri Lanka">
+    <meta property="og:description"
+        content="Experience world-class hospitality in the heart of Sri Lanka's natural beauty.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://capitalresortinn.com">
+    <meta property="og:image" content="images/hero-bg.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Capital Resort Inn | Luxury Boutique Hotel">
+    <meta name="twitter:description" content="Experience world-class hospitality in Monaragala, Sri Lanka.">
+    <meta name="twitter:image" content="images/hero-bg.jpg">
+
+    <title>Capital Resort Inn | Luxury Boutique Hotel in Monaragala, Sri Lanka</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Preload Critical Assets -->
+    <link rel="preload" as="image" href="images/logo.png">
+    <link rel="preload" as="image" href="images/hero-bg.jpg">
+
+    <!-- Deferred Custom Script -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <!-- Preloader with Hotel Symbol -->
+    <div class="preloader">
+        <div class="preloader-logo">
+            <img src="images/logo.png" alt="Capital Resort Inn Logo">
+        </div>
+        <!-- Hotel Symbol Spinner - Palm Tree Icon -->
+        <div class="preloader-symbol">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <!-- Palm Tree / Resort Symbol -->
+                <path
+                    d="M50 85 L50 55 M50 55 Q30 45 25 30 Q35 40 50 45 Q65 40 75 30 Q70 45 50 55 M50 45 Q35 35 30 20 Q40 32 50 38 Q60 32 70 20 Q65 35 50 45 M50 38 Q40 28 38 15 Q45 25 50 30 Q55 25 62 15 Q60 28 50 38" />
+                <ellipse cx="50" cy="88" rx="12" ry="4" />
+            </svg>
+        </div>
+        <div class="preloader-progress">
+            <div class="preloader-progress-bar"></div>
+        </div>
+        <div class="preloader-text">Loading Experience</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <img src="images/logo.png" alt="Capital Resort Inn">
+            </a>
+
+            <ul class="navbar-nav" role="menubar">
+                <li role="none"><a href="index.html" class="nav-link active" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="rooms.html" class="nav-link" role="menuitem">Rooms & Suites</a></li>
+                <li role="none"><a href="wedding.html" class="nav-link" role="menuitem">Weddings</a></li>
+                <li role="none"><a href="dining.html" class="nav-link" role="menuitem">Dining</a></li>
+                <li role="none"><a href="gallery.html" class="nav-link" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+
+            <a href="contact.html#booking" class="navbar-cta">Book Now</a>
+
+            <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg" id="hero-bg" style="background-image: url('images/hero-bg.jpg');"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <span class="hero-subtitle">Welcome to Paradise</span>
+            <h1 class="hero-title">Experience <span>Luxury</span> in the Heart of Sri Lanka</h1>
+            <p class="hero-description">Nestled in the lush hills of Monaragala, Capital Resort Inn offers an
+                unforgettable escape where traditional Sri Lankan hospitality meets modern elegance.</p>
+            <div class="hero-cta">
+                <a href="contact.html#booking" class="btn btn-primary">Book Your Stay</a>
+                <a href="rooms.html" class="btn btn-secondary">Explore Rooms</a>
+            </div>
+        </div>
+
+        <!-- Mouse Scroll Indicator -->
+        <div class="hero-scroll">
+            <div class="mouse-scroll"></div>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="section section-cream" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content reveal-left">
+                    <span class="section-subtitle">About Us</span>
+                    <h2>A Sanctuary of Tranquility</h2>
+                    <p>Set on a leafy hillside in Monaragala, Capital Resort Inn is your gateway to Sri Lanka's rich
+                        cultural heritage and natural beauty. Just 21 km from the Ancient Yudaganawa Stupa and 25 km
+                        from the Maligawila Buddha Statue, our hotel offers the perfect blend of accessibility and
+                        serenity.</p>
+                    <p>Our straightforward rooms offer Wi-Fi and flat-screen TVs, plus en suite wet rooms. Upgraded
+                        rooms add air conditioning for your comfort. With an outdoor pool featuring a kids' area,
+                        bar/restaurant, and event space, we cater to every type of traveler.</p>
+                    <a href="about.html" class="btn btn-outline">Discover Our Story</a>
+
+                </div>
+
+                <div class="about-images reveal-right">
+                    <div class="about-image-main img-loading">
+                        <img src="images/about-couple.jpg" alt="Couple enjoying view at Capital Resort Inn"
+                            loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="about-image-secondary img-loading">
+                        <img src="images/pool.jpg" alt="Resort swimming pool" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="about-image-secondary img-loading">
+                        <img src="images/restaurant.jpg" alt="Hotel restaurant" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="about-experience">
+                        <div class="years">15+</div>
+                        <div class="text">Years</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats - Centered and Enlarged -->
+            <div class="about-stats reveal">
+                <div class="stat-item">
+                    <div class="stat-number" data-counter="15" data-suffix="+">0</div>
+                    <div class="stat-label">Years of Excellence</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-counter="50" data-suffix="+">0</div>
+                    <div class="stat-label">Luxury Rooms</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-counter="10000" data-suffix="+">0</div>
+                    <div class="stat-label">Happy Guests</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Preview Section -->
+    <section class="section" id="rooms">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Accommodations</span>
+                <h2>Rooms & Suites</h2>
+                <p>Choose from our selection of thoughtfully designed rooms, each offering comfort, style, and modern
+                    amenities for a restful stay.</p>
+            </div>
+
+            <div class="rooms-grid">
+                <!-- Standard Room -->
+                <div class="room-card reveal reveal-delay-1" data-room="standard">
+                    <div class="room-image img-loading">
+                        <img src="images/room-standard.jpg" alt="Standard Room at Capital Resort Inn" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                        <span class="room-badge">Popular</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Standard Room</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> 1 Bed</span>
+                            <span><i class="fas fa-expand"></i> 25 m²</span>
+                        </div>
+                        <div class="room-price">$45<span>/night</span></div>
+                        <div class="room-features">
+                            <span class="room-feature">Wi-Fi</span>
+                            <span class="room-feature">TV</span>
+                            <span class="room-feature">En-suite</span>
+                        </div>
+                        <a href="rooms.html#standard" class="btn btn-primary btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Deluxe Room -->
+                <div class="room-card reveal reveal-delay-2" data-room="deluxe">
+                    <div class="room-image img-loading">
+                        <img src="images/room-deluxe.jpg" alt="Deluxe Room at Capital Resort Inn" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                        <span class="room-badge">Best Value</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Deluxe Room</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fas fa-expand"></i> 35 m²</span>
+                        </div>
+                        <div class="room-price">$65<span>/night</span></div>
+                        <div class="room-features">
+                            <span class="room-feature">A/C</span>
+                            <span class="room-feature">Wi-Fi</span>
+                            <span class="room-feature">TV</span>
+                            <span class="room-feature">Garden View</span>
+                        </div>
+                        <a href="rooms.html#deluxe" class="btn btn-primary btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Suite -->
+                <div class="room-card reveal reveal-delay-3" data-room="suite">
+                    <div class="room-image img-loading">
+                        <img src="images/room-suite.jpg" alt="Luxury Suite at Capital Resort Inn" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                        <span class="room-badge">Premium</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Executive Suite</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 4 Guests</span>
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-expand"></i> 55 m²</span>
+                        </div>
+                        <div class="room-price">$95<span>/night</span></div>
+                        <div class="room-features">
+                            <span class="room-feature">A/C</span>
+                            <span class="room-feature">Living Area</span>
+                            <span class="room-feature">Balcony</span>
+                            <span class="room-feature">Mini Bar</span>
+                        </div>
+                        <a href="rooms.html#suite" class="btn btn-primary btn-small">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 reveal">
+                <a href="rooms.html" class="btn btn-outline">View All Rooms</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section - Enhanced Amenities -->
+    <section class="section section-dark" id="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Our Amenities</span>
+                <h2>World-Class Facilities</h2>
+                <p class="text-light">Experience comfort and convenience with our comprehensive range of amenities
+                    designed for your perfect stay.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-swimming-pool"></i>
+                    </div>
+                    <h3>Outdoor Pool</h3>
+                    <p>Take a refreshing dip in our beautiful outdoor pool with a dedicated kids' area for family fun.
+                    </p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Restaurant & Bar</h3>
+                    <p>Savor delicious local and international cuisine at our restaurant with table service and buffet
+                        dinners.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>24-Hour Service</h3>
+                    <p>Enjoy round-the-clock room service, front desk assistance, and housekeeping at your convenience.
+                    </p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Free Wi-Fi</h3>
+                    <p>Stay connected with complimentary high-speed Wi-Fi available throughout the property.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-5">
+                    <div class="feature-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Free Parking</h3>
+                    <p>Convenient on-site parking available for all our guests at no additional charge.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Event Space</h3>
+                    <p>Host your special occasions, meetings, and celebrations in our versatile event spaces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section section-cream" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Guest Reviews</span>
+                <h2>What Our Guests Say</h2>
+                <p>Discover why travelers from around the world choose Capital Resort Inn for their Sri Lankan getaway.
+                </p>
+            </div>
+
+            <div class="testimonials-slider reveal">
+                <div class="testimonials-track">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-quote">"An absolutely wonderful experience! The staff went above and
+                                beyond to make our honeymoon special. The pool area is stunning and the food was
+                                delicious. Highly recommend!"</p>
+                            <div class="testimonial-author">
+                                <img src="images/avatar-1.jpg" alt="John Smith" class="testimonial-avatar"
+                                    loading="lazy">
+                                <div class="testimonial-name">John Smith</div>
+                                <div class="testimonial-location">London, UK</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-quote">"Perfect location to explore the ancient sites. The rooms are
+                                clean and comfortable, and the staff is incredibly helpful. Will definitely return on
+                                our next trip to Sri Lanka!"</p>
+                            <div class="testimonial-author">
+                                <img src="images/avatar-2.jpg" alt="Sarah Chen" class="testimonial-avatar"
+                                    loading="lazy">
+                                <div class="testimonial-name">Sarah Chen</div>
+                                <div class="testimonial-location">Singapore</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p class="testimonial-quote">"Great value for money! The breakfast buffet was amazing with
+                                so many options. The location is peaceful and the views are beautiful. Perfect for
+                                families."</p>
+                            <div class="testimonial-author">
+                                <img src="images/avatar-3.jpg" alt="Emma Wilson" class="testimonial-avatar"
+                                    loading="lazy">
+                                <div class="testimonial-name">Emma Wilson</div>
+                                <div class="testimonial-location">Melbourne, Australia</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-nav">
+                    <button class="testimonial-btn prev" aria-label="Previous testimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="testimonial-btn next" aria-label="Next testimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <div class="testimonial-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Preview Section -->
+    <section class="section" id="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Visual Journey</span>
+                <h2>Our Gallery</h2>
+                <p>Take a glimpse into the beauty and elegance that awaits you at Capital Resort Inn.</p>
+            </div>
+
+            <div class="gallery-grid reveal">
+                <div class="gallery-item img-loading">
+                    <img src="images/hero-bg.jpg" alt="Capital Resort Inn exterior view" loading="lazy"
+                        onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item img-loading">
+                    <img src="images/pool.jpg" alt="Swimming pool area" loading="lazy"
+                        onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item img-loading">
+                    <img src="images/restaurant.jpg" alt="Restaurant interior" loading="lazy"
+                        onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item img-loading">
+                    <img src="images/spa.jpg" alt="Spa treatment room" loading="lazy"
+                        onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item img-loading">
+                    <img src="images/gallery-1.jpg" alt="Tropical garden pathway" loading="lazy"
+                        onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item img-loading">
+                    <img src="images/gallery-2.jpg" alt="Hotel bar" loading="lazy"
+                        onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 reveal">
+                <a href="gallery.html" class="btn btn-outline">View Full Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="newsletter">
+        <div class="container">
+            <div class="newsletter-content reveal">
+                <div class="newsletter-text">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get exclusive offers, travel tips, and updates delivered to your inbox.</p>
+                </div>
+                <form class="newsletter-form" action="#" method="POST">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email address" required
+                        aria-label="Email address">
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Capital Resort Inn" class="footer-logo">
+                    <p>Experience the perfect blend of luxury, comfort, and authentic Sri Lankan hospitality in the
+                        heart of Monaragala.</p>
+                    <!-- Footer Social Icons - Horizontal -->
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="wedding.html">Weddings</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Room Service</a></li>
+                        <li><a href="#">Spa & Wellness</a></li>
+                        <li><a href="#">Event Planning</a></li>
+                        <li><a href="#">Airport Transfer</a></li>
+                        <li><a href="#">Tour Packages</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Bibila Road, Hulandawa, Monaragala 91000, Sri Lanka</p>
+                    <p><i class="fas fa-phone"></i> +94 77 616 6222</p>
+                    <p><i class="fas fa-envelope"></i> info@capitalresortinn.com</p>
+                    <p><i class="fas fa-clock"></i> Check-in: 14:00 | Check-out: 11:00</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Capital Resort Inn. All rights reserved.</p>
+                </div>
+                <div class="footer-payment">
+                    <div class="payment-icon"><i class="fab fa-cc-visa"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-mastercard"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-amex"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-paypal"></i></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/94776166222" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+</body>
+
+</html>

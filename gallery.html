@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the beauty of Capital Resort Inn through our photo gallery. View our rooms, facilities, dining, and the stunning surroundings of Monaragala, Sri Lanka.">
+    <meta name="keywords" content="Capital Resort Inn gallery, hotel photos Sri Lanka, Monaragala resort images">
+    <meta name="author" content="Capital Resort Inn">
+    <meta name="robots" content="index, follow">
+    
+    <title>Gallery | Capital Resort Inn - Monaragala, Sri Lanka</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Preload Critical Assets -->
+    <link rel="preload" as="image" href="images/logo.png">
+    <link rel="preload" as="image" href="images/gallery-1.jpg">
+
+    <!-- Deferred Custom Script -->
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <!-- Preloader with Hotel Symbol -->
+    <div class="preloader">
+        <div class="preloader-logo">
+            <img src="images/logo.png" alt="Capital Resort Inn Logo">
+        </div>
+        <div class="preloader-symbol">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 85 L50 55 M50 55 Q30 45 25 30 Q35 40 50 45 Q65 40 75 30 Q70 45 50 55 M50 45 Q35 35 30 20 Q40 32 50 38 Q60 32 70 20 Q65 35 50 45 M50 38 Q40 28 38 15 Q45 25 50 30 Q55 25 62 15 Q60 28 50 38"/>
+                <ellipse cx="50" cy="88" rx="12" ry="4"/>
+            </svg>
+        </div>
+        <div class="preloader-progress">
+            <div class="preloader-progress-bar"></div>
+        </div>
+        <div class="preloader-text">Loading Experience</div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <img src="images/logo.png" alt="Capital Resort Inn">
+            </a>
+            
+            <ul class="navbar-nav" role="menubar">
+                <li role="none"><a href="index.html" class="nav-link" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="rooms.html" class="nav-link" role="menuitem">Rooms & Suites</a></li>
+                <li role="none"><a href="wedding.html" class="nav-link" role="menuitem">Weddings</a></li>
+                <li role="none"><a href="dining.html" class="nav-link" role="menuitem">Dining</a></li>
+                <li role="none"><a href="gallery.html" class="nav-link active" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+            
+            <a href="contact.html#booking" class="navbar-cta">Book Now</a>
+            
+            <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 70vh;">
+        <div class="hero-bg" id="hero-bg" style="background-image: url('images/gallery-1.jpg');"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <span class="hero-subtitle">Visual Journey</span>
+            <h1 class="hero-title">Our <span>Gallery</span></h1>
+            <p class="hero-description">A glimpse into the beauty that awaits you</p>
+        </div>
+        
+        <!-- Mouse Scroll Indicator -->
+        <div class="hero-scroll">
+            <div class="mouse-scroll"></div>
+        </div>
+    </section>
+    
+    <!-- Gallery Filter Section -->
+    <section class="section section-cream" id="gallery-filter">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Explore</span>
+                <h2>Discover Our World</h2>
+                <p>Browse through our collection of images showcasing the best of Capital Resort Inn</p>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="gallery-grid reveal">
+                <div class="gallery-item img-loading" data-category="hotel">
+                    <img src="images/hero-bg.jpg" alt="Capital Resort Inn exterior view with pool" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/hero-bg.jpg', 'Capital Resort Inn Exterior')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="rooms">
+                    <img src="images/room-deluxe.jpg" alt="Deluxe Room interior" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/room-deluxe.jpg', 'Deluxe Room')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="facilities">
+                    <img src="images/pool.jpg" alt="Swimming pool area" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/pool.jpg', 'Outdoor Swimming Pool')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="dining">
+                    <img src="images/restaurant.jpg" alt="Hotel restaurant" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/restaurant.jpg', 'Restaurant')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="rooms">
+                    <img src="images/room-suite.jpg" alt="Executive Suite" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/room-suite.jpg', 'Executive Suite')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="facilities">
+                    <img src="images/spa.jpg" alt="Spa treatment room" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/spa.jpg', 'Spa & Wellness')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="gardens">
+                    <img src="images/gallery-1.jpg" alt="Tropical garden pathway" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/gallery-1.jpg', 'Garden Pathway')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="dining">
+                    <img src="images/gallery-2.jpg" alt="Hotel bar" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/gallery-2.jpg', 'Bar & Lounge')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="rooms">
+                    <img src="images/gallery-3.jpg" alt="Luxury bathroom" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/gallery-3.jpg', 'Bathroom')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="dining">
+                    <img src="images/gallery-5.jpg" alt="Sri Lankan breakfast" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/gallery-5.jpg', 'Breakfast Spread')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="dining">
+                    <img src="images/gallery-6.jpg" alt="Breakfast on balcony" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/gallery-6.jpg', 'Room Service Breakfast')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="attractions">
+                    <img src="images/attraction-1.jpg" alt="Ancient Yudaganawa Stupa" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/attraction-1.jpg', 'Yudaganawa Stupa')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="rooms">
+                    <img src="images/room-standard.jpg" alt="Standard Room" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/room-standard.jpg', 'Standard Room')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="gardens">
+                    <img src="images/about-couple.jpg" alt="Couple enjoying view" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/about-couple.jpg', 'Scenic Views')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="facilities">
+                    <img src="images/hero-bg.jpg" alt="Resort exterior" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/hero-bg.jpg', 'Resort Overview')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item img-loading" data-category="dining">
+                    <img src="images/restaurant.jpg" alt="Dining area" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay" onclick="openLightbox('images/restaurant.jpg', 'Fine Dining')">
+                        <div class="gallery-icon"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Video Section -->
+    <section class="section section-dark" id="video">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Experience</span>
+                <h2>Virtual Tour</h2>
+                <p class="text-light">Take a virtual journey through Capital Resort Inn</p>
+            </div>
+            
+            <div class="reveal" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 16px;">
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, var(--secondary-navy) 0%, var(--secondary-navy-light) 100%); display: flex; align-items: center; justify-content: center; flex-direction: column;">
+                    <div style="width: 100px; height: 100px; background: var(--primary-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 2rem; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                        <i class="fas fa-play" style="font-size: 2.5rem; color: var(--secondary-navy-dark); margin-left: 8px;"></i>
+                    </div>
+                    <h3 style="color: var(--text-light); font-family: var(--font-primary); font-size: 2rem; margin-bottom: 1rem;">Coming Soon</h3>
+                    <p style="color: var(--text-muted);">Our virtual tour is being prepared. Check back soon!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Instagram Feed Section -->
+    <section class="section section-cream" id="instagram">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Follow Us</span>
+                <h2>@capitalresortinn</h2>
+                <p>Follow us on Instagram for the latest updates and behind-the-scenes moments</p>
+            </div>
+            
+            <div class="gallery-grid reveal" style="grid-template-columns: repeat(6, 1fr);">
+                <div class="gallery-item img-loading" style="aspect-ratio: 1;">
+                    <img src="images/pool.jpg" alt="Instagram photo 1" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item img-loading" style="aspect-ratio: 1;">
+                    <img src="images/room-deluxe.jpg" alt="Instagram photo 2" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item img-loading" style="aspect-ratio: 1;">
+                    <img src="images/gallery-5.jpg" alt="Instagram photo 3" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item img-loading" style="aspect-ratio: 1;">
+                    <img src="images/gallery-1.jpg" alt="Instagram photo 4" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item img-loading" style="aspect-ratio: 1;">
+                    <img src="images/spa.jpg" alt="Instagram photo 5" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item img-loading" style="aspect-ratio: 1;">
+                    <img src="images/about-couple.jpg" alt="Instagram photo 6" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4 reveal">
+                <a href="#" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram"></i> Follow Us on Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="section section-dark" style="background: linear-gradient(rgba(26, 31, 46, 0.9), rgba(26, 31, 46, 0.9)), url('images/hero-bg.jpg') center/cover fixed;">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Experience It Yourself</span>
+                <h2 class="text-light" style="margin-bottom: 1.5rem;">Book Your Stay Today</h2>
+                <p class="text-light" style="max-width: 600px; margin: 0 auto 2rem;">Ready to experience the beauty of Capital Resort Inn in person? Book your stay now and create unforgettable memories.</p>
+                <a href="contact.html#booking" class="btn btn-primary btn-large">Reserve Now</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.95); z-index: 10000; align-items: center; justify-content: center;">
+        <button class="lightbox-close" onclick="closeLightbox()" style="position: absolute; top: 20px; right: 20px; background: none; border: none; color: white; font-size: 2.5rem; cursor: pointer; z-index: 10001;">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-nav lightbox-prev" onclick="changeImage(-1)" style="position: absolute; left: 20px; background: rgba(255,255,255,0.1); border: none; color: white; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; font-size: 1.5rem;">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav lightbox-next" onclick="changeImage(1)" style="position: absolute; right: 20px; background: rgba(255,255,255,0.1); border: none; color: white; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; font-size: 1.5rem;">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content" style="max-width: 90%; max-height: 90%;">
+            <img id="lightbox-image" src="" alt="" style="max-width: 100%; max-height: 85vh; object-fit: contain;">
+            <p id="lightbox-caption" style="color: white; text-align: center; margin-top: 1rem; font-family: var(--font-primary); font-size: 1.25rem;"></p>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Capital Resort Inn" class="footer-logo">
+                    <p>Experience the perfect blend of luxury, comfort, and authentic Sri Lankan hospitality in the heart of Monaragala.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="wedding.html">Weddings</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Room Service</a></li>
+                        <li><a href="#">Spa & Wellness</a></li>
+                        <li><a href="#">Event Planning</a></li>
+                        <li><a href="#">Airport Transfer</a></li>
+                        <li><a href="#">Tour Packages</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Bibila Road, Hulandawa, Monaragala 91000, Sri Lanka</p>
+                    <p><i class="fas fa-phone"></i> +94 77 616 6222</p>
+                    <p><i class="fas fa-envelope"></i> info@capitalresortinn.com</p>
+                    <p><i class="fas fa-clock"></i> Check-in: 14:00 | Check-out: 11:00</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Capital Resort Inn. All rights reserved.</p>
+                </div>
+                <div class="footer-payment">
+                    <div class="payment-icon"><i class="fab fa-cc-visa"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-mastercard"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-amex"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-paypal"></i></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/94776166222" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <!-- Lightbox JavaScript -->
+    <script>
+        // Gallery images array for lightbox navigation
+        const galleryImages = [
+            { src: 'images/hero-bg.jpg', caption: 'Capital Resort Inn Exterior' },
+            { src: 'images/room-deluxe.jpg', caption: 'Deluxe Room' },
+            { src: 'images/pool.jpg', caption: 'Outdoor Swimming Pool' },
+            { src: 'images/restaurant.jpg', caption: 'Restaurant' },
+            { src: 'images/room-suite.jpg', caption: 'Executive Suite' },
+            { src: 'images/spa.jpg', caption: 'Spa & Wellness' },
+            { src: 'images/gallery-1.jpg', caption: 'Garden Pathway' },
+            { src: 'images/gallery-2.jpg', caption: 'Bar & Lounge' },
+            { src: 'images/gallery-3.jpg', caption: 'Bathroom' },
+            { src: 'images/gallery-5.jpg', caption: 'Breakfast Spread' },
+            { src: 'images/gallery-6.jpg', caption: 'Room Service Breakfast' },
+            { src: 'images/attraction-1.jpg', caption: 'Yudaganawa Stupa' },
+            { src: 'images/room-standard.jpg', caption: 'Standard Room' },
+            { src: 'images/about-couple.jpg', caption: 'Scenic Views' },
+            { src: 'images/hero-bg.jpg', caption: 'Resort Overview' },
+            { src: 'images/restaurant.jpg', caption: 'Fine Dining' }
+        ];
+        
+        let currentImageIndex = 0;
+        
+        function openLightbox(src, caption) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            
+            // Find the index of the clicked image
+            currentImageIndex = galleryImages.findIndex(img => img.src === src);
+            if (currentImageIndex === -1) currentImageIndex = 0;
+            
+            lightboxImage.src = src;
+            lightboxCaption.textContent = caption;
+            lightbox.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.style.display = 'none';
+            document.body.style.overflow = '';
+        }
+        
+        function changeImage(direction) {
+            currentImageIndex += direction;
+            
+            if (currentImageIndex < 0) {
+                currentImageIndex = galleryImages.length - 1;
+            } else if (currentImageIndex >= galleryImages.length) {
+                currentImageIndex = 0;
+            }
+            
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            
+            lightboxImage.src = galleryImages[currentImageIndex].src;
+            lightboxCaption.textContent = galleryImages[currentImageIndex].caption;
+        }
+        
+        // Close lightbox on escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            } else if (e.key === 'ArrowLeft') {
+                changeImage(-1);
+            } else if (e.key === 'ArrowRight') {
+                changeImage(1);
+            }
+        });
+        
+        // Close lightbox when clicking outside the image
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeLightbox();
+            }
+        });
+    </script>
+    
+    <!-- Main JavaScript -->
+</body>
+</html>

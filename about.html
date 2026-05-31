@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn about Capital Resort Inn's story, mission, and commitment to providing exceptional hospitality in Monaragala, Sri Lanka.">
+    <meta name="keywords" content="about Capital Resort Inn, hotel history, Monaragala hotel, Sri Lanka hospitality">
+    <meta name="author" content="Capital Resort Inn">
+    <meta name="robots" content="index, follow">
+
+    <title>About Us | Capital Resort Inn - Monaragala, Sri Lanka</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Preload Critical Assets -->
+    <link rel="preload" as="image" href="images/logo.png">
+    <link rel="preload" as="image" href="images/pool.jpg">
+
+    <!-- Deferred Custom Script -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <!-- Preloader with Hotel Symbol -->
+    <div class="preloader">
+        <div class="preloader-logo">
+            <img src="images/logo.png" alt="Capital Resort Inn Logo">
+        </div>
+        <!-- Hotel Symbol Spinner - Palm Tree Icon -->
+        <div class="preloader-symbol">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <!-- Palm Tree / Resort Symbol -->
+                <path
+                    d="M50 85 L50 55 M50 55 Q30 45 25 30 Q35 40 50 45 Q65 40 75 30 Q70 45 50 55 M50 45 Q35 35 30 20 Q40 32 50 38 Q60 32 70 20 Q65 35 50 45 M50 38 Q40 28 38 15 Q45 25 50 30 Q55 25 62 15 Q60 28 50 38" />
+                <ellipse cx="50" cy="88" rx="12" ry="4" />
+            </svg>
+        </div>
+        <div class="preloader-progress">
+            <div class="preloader-progress-bar"></div>
+        </div>
+        <div class="preloader-text">Loading Experience</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <img src="images/logo.png" alt="Capital Resort Inn">
+            </a>
+
+            <ul class="navbar-nav" role="menubar">
+                <li role="none"><a href="index.html" class="nav-link" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" class="nav-link active" role="menuitem">About</a></li>
+                <li role="none"><a href="rooms.html" class="nav-link" role="menuitem">Rooms & Suites</a></li>
+                <li role="none"><a href="wedding.html" class="nav-link" role="menuitem">Weddings</a></li>
+                <li role="none"><a href="dining.html" class="nav-link" role="menuitem">Dining</a></li>
+                <li role="none"><a href="gallery.html" class="nav-link" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+
+            <a href="contact.html#booking" class="navbar-cta">Book Now</a>
+
+            <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 70vh;">
+        <div class="hero-bg" id="hero-bg" style="background-image: url('images/pool.jpg');"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <span class="hero-subtitle">Discover Our Story</span>
+            <h1 class="hero-title">About <span>Us</span></h1>
+            <p class="hero-description">A legacy of hospitality excellence in the heart of Sri Lanka</p>
+        </div>
+
+        <!-- Mouse Scroll Indicator -->
+        <div class="hero-scroll">
+            <div class="mouse-scroll"></div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="section section-cream" id="story">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content reveal-left">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2>A Journey of Hospitality Excellence</h2>
+                    <p>Founded over 15 years ago, Capital Resort Inn began as a small family-owned guesthouse with a
+                        simple vision: to provide travelers with an authentic Sri Lankan experience combined with
+                        world-class hospitality.</p>
+                    <p>Located on a picturesque leafy hillside in Monaragala, our hotel has grown from humble beginnings
+                        into one of the region's most beloved boutique resorts. Throughout our journey, we've remained
+                        committed to our core values of warmth, authenticity, and exceptional service.</p>
+                    <p>Today, Capital Resort Inn welcomes guests from around the world who seek to explore Sri Lanka's
+                        rich cultural heritage while enjoying the comfort and luxury of a modern boutique hotel.</p>
+
+                </div>
+
+                <div class="about-images reveal-right">
+                    <div class="about-image-main img-loading">
+                        <img src="images/hero-bg.jpg" alt="Capital Resort Inn main building" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="about-image-secondary img-loading">
+                        <img src="images/gallery-5.jpg" alt="Sri Lankan breakfast" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="about-image-secondary img-loading">
+                        <img src="images/gallery-6.jpg" alt="Room service breakfast" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats - Centered and Enlarged -->
+            <div class="about-stats reveal">
+                <div class="stat-item">
+                    <div class="stat-number" data-counter="15" data-suffix="+">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-counter="50" data-suffix="+">0</div>
+                    <div class="stat-label">Elegant Rooms</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-counter="100" data-suffix="%">0</div>
+                    <div class="stat-label">Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="section" id="mission">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Our Purpose</span>
+                <h2>Mission & Vision</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To provide exceptional hospitality experiences that celebrate Sri Lankan culture while ensuring
+                        the utmost comfort and satisfaction for every guest who walks through our doors.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To be recognized as the premier boutique hotel in Sri Lanka's hill country, known for our
+                        authentic experiences, sustainable practices, and unwavering commitment to excellence.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Our Values</h3>
+                    <p>Integrity, warmth, authenticity, and excellence guide everything we do. We believe in creating
+                        meaningful connections with our guests and contributing positively to our community.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Detail Section - Enhanced -->
+    <section class="section section-dark" id="amenities">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Facilities</span>
+                <h2>Hotel Amenities</h2>
+                <p class="text-light">Everything you need for a comfortable and memorable stay</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-swimming-pool"></i>
+                    </div>
+                    <h3>Outdoor Pool</h3>
+                    <p>Our stunning outdoor pool features crystal-clear waters, comfortable loungers, and a dedicated
+                        children's area for family enjoyment.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Restaurant & Bar</h3>
+                    <p>Enjoy delicious Sri Lankan and international cuisine with table service, buffet dinners, and a
+                        well-stocked bar featuring local and imported beverages.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>24-Hour Services</h3>
+                    <p>Round-the-clock front desk, room service, and housekeeping ensure your needs are met at any hour
+                        of the day or night.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Complimentary Wi-Fi</h3>
+                    <p>Stay connected with free high-speed internet access available throughout the hotel premises, from
+                        your room to the poolside.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-5">
+                    <div class="feature-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Free Parking</h3>
+                    <p>Secure on-site parking is available for all guests at no additional charge, with space for cars,
+                        vans, and buses.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Event Spaces</h3>
+                    <p>Our versatile event spaces are perfect for weddings, corporate meetings, family celebrations, and
+                        special occasions of all sizes.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3>Air Conditioning</h3>
+                    <p>Our upgraded rooms feature modern air conditioning systems to ensure your comfort during warm
+                        tropical days and nights.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h3>Entertainment</h3>
+                    <p>All rooms are equipped with flat-screen TVs offering local and international channels for your
+                        entertainment.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>Breakfast Included</h3>
+                    <p>Start your day with our delicious breakfast buffet featuring Sri Lankan specialties and
+                        international favorites (available at extra charge).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nearby Attractions Section -->
+    <section class="section section-cream" id="attractions">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Explore</span>
+                <h2>Nearby Attractions</h2>
+                <p>Discover the rich cultural heritage and natural beauty surrounding our hotel</p>
+            </div>
+
+            <div class="rooms-grid">
+                <!-- Attraction 1 -->
+                <div class="room-card reveal reveal-delay-1">
+                    <div class="room-image img-loading">
+                        <img src="images/attraction-1.jpg" alt="Ancient Yudaganawa Stupa" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="room-content">
+                        <h3>Yudaganawa Stupa</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> 21 km away</span>
+                            <span><i class="fas fa-landmark"></i> Ancient Site</span>
+                        </div>
+                        <p>One of the largest stupas in Sri Lanka, this ancient Buddhist monument dates back over 2,000
+                            years and offers a glimpse into the island's rich religious heritage.</p>
+                    </div>
+                </div>
+
+                <!-- Attraction 2 -->
+                <div class="room-card reveal reveal-delay-2">
+                    <div class="room-image img-loading">
+                        <img src="images/gallery-1.jpg" alt="Maligawila Buddha Statue" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="room-content">
+                        <h3>Maligawila Buddha Statue</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> 25 km away</span>
+                            <span><i class="fas fa-landmark"></i> Historic</span>
+                        </div>
+                        <p>Standing at an impressive height, this ancient standing Buddha statue is one of the tallest
+                            and most well-preserved in Sri Lanka, showcasing remarkable craftsmanship.</p>
+                    </div>
+                </div>
+
+                <!-- Attraction 3 -->
+                <div class="room-card reveal reveal-delay-3">
+                    <div class="room-image img-loading">
+                        <img src="images/pool.jpg" alt="Monaragala Town" loading="lazy"
+                            onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="room-content">
+                        <h3>Monaragala Town</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> 5 km away</span>
+                            <span><i class="fas fa-bus"></i> Bus Station</span>
+                        </div>
+                        <p>Explore the local town with its bustling markets, authentic eateries, and friendly locals.
+                            The bus station provides easy connections to major cities across Sri Lanka.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section" id="team">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Our People</span>
+                <h2>Meet Our Team</h2>
+                <p>The dedicated professionals who make your stay exceptional</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon"
+                        style="width: 120px; height: 120px; border-radius: 50%; overflow: hidden;">
+                        <img src="images/avatar-1.jpg" alt="General Manager"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Rajitha Perera</h3>
+                    <p style="color: var(--primary-gold); font-weight: 600;">General Manager</p>
+                    <p>With over 20 years in hospitality, Rajitha leads our team with passion and dedication to
+                        excellence.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon"
+                        style="width: 120px; height: 120px; border-radius: 50%; overflow: hidden;">
+                        <img src="images/avatar-2.jpg" alt="Head Chef"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Chef Nimal Silva</h3>
+                    <p style="color: var(--primary-gold); font-weight: 600;">Executive Chef</p>
+                    <p>Chef Nimal brings the authentic flavors of Sri Lanka to every dish with his culinary expertise.
+                    </p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon"
+                        style="width: 120px; height: 120px; border-radius: 50%; overflow: hidden;">
+                        <img src="images/avatar-3.jpg" alt="Front Office Manager"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Shirani Fernando</h3>
+                    <p style="color: var(--primary-gold); font-weight: 600;">Front Office Manager</p>
+                    <p>Shirani ensures every guest receives a warm welcome and personalized service throughout their
+                        stay.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section section-dark"
+        style="background: linear-gradient(rgba(26, 31, 46, 0.9), rgba(26, 31, 46, 0.9)), url('images/restaurant.jpg') center/cover fixed;">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Ready to Experience?</span>
+                <h2 class="text-light" style="margin-bottom: 1.5rem;">Book Your Stay Today</h2>
+                <p class="text-light" style="max-width: 600px; margin: 0 auto 2rem;">Experience the perfect blend of
+                    luxury, comfort, and authentic Sri Lankan hospitality. We look forward to welcoming you.</p>
+                <a href="contact.html#booking" class="btn btn-primary btn-large">Reserve Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Capital Resort Inn" class="footer-logo">
+                    <p>Experience the perfect blend of luxury, comfort, and authentic Sri Lankan hospitality in the
+                        heart of Monaragala.</p>
+                    <!-- Footer Social Icons - Horizontal -->
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="wedding.html">Weddings</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Room Service</a></li>
+                        <li><a href="#">Spa & Wellness</a></li>
+                        <li><a href="#">Event Planning</a></li>
+                        <li><a href="#">Airport Transfer</a></li>
+                        <li><a href="#">Tour Packages</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Bibila Road, Hulandawa, Monaragala 91000, Sri Lanka</p>
+                    <p><i class="fas fa-phone"></i> +94 77 616 6222</p>
+                    <p><i class="fas fa-envelope"></i> info@capitalresortinn.com</p>
+                    <p><i class="fas fa-clock"></i> Check-in: 14:00 | Check-out: 11:00</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Capital Resort Inn. All rights reserved.</p>
+                </div>
+                <div class="footer-payment">
+                    <div class="payment-icon"><i class="fab fa-cc-visa"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-mastercard"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-amex"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-paypal"></i></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/94776166222" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+</body>
+
+</html>

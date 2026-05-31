@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our range of elegant rooms and suites at Capital Resort Inn. From standard rooms to executive suites, find your perfect accommodation in Monaragala, Sri Lanka.">
+    <meta name="keywords" content="hotel rooms Monaragala, luxury suites Sri Lanka, accommodation, Capital Resort Inn rooms">
+    <meta name="author" content="Capital Resort Inn">
+    <meta name="robots" content="index, follow">
+    
+    <title>Rooms & Suites | Capital Resort Inn - Monaragala, Sri Lanka</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Preload Critical Assets -->
+    <link rel="preload" as="image" href="images/logo.png">
+    <link rel="preload" as="image" href="images/room-deluxe.jpg">
+
+    <!-- Deferred Custom Script -->
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <!-- Preloader with Hotel Symbol -->
+    <div class="preloader">
+        <div class="preloader-logo">
+            <img src="images/logo.png" alt="Capital Resort Inn Logo">
+        </div>
+        <div class="preloader-symbol">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 85 L50 55 M50 55 Q30 45 25 30 Q35 40 50 45 Q65 40 75 30 Q70 45 50 55 M50 45 Q35 35 30 20 Q40 32 50 38 Q60 32 70 20 Q65 35 50 45 M50 38 Q40 28 38 15 Q45 25 50 30 Q55 25 62 15 Q60 28 50 38"/>
+                <ellipse cx="50" cy="88" rx="12" ry="4"/>
+            </svg>
+        </div>
+        <div class="preloader-progress">
+            <div class="preloader-progress-bar"></div>
+        </div>
+        <div class="preloader-text">Loading Experience</div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <img src="images/logo.png" alt="Capital Resort Inn">
+            </a>
+            
+            <ul class="navbar-nav" role="menubar">
+                <li role="none"><a href="index.html" class="nav-link" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="rooms.html" class="nav-link active" role="menuitem">Rooms & Suites</a></li>
+                <li role="none"><a href="wedding.html" class="nav-link" role="menuitem">Weddings</a></li>
+                <li role="none"><a href="dining.html" class="nav-link" role="menuitem">Dining</a></li>
+                <li role="none"><a href="gallery.html" class="nav-link" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+            
+            <a href="contact.html#booking" class="navbar-cta">Book Now</a>
+            
+            <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 70vh;">
+        <div class="hero-bg" id="hero-bg" style="background-image: url('images/room-deluxe.jpg');"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <span class="hero-subtitle">Accommodations</span>
+            <h1 class="hero-title">Rooms & <span>Suites</span></h1>
+            <p class="hero-description">Elegant spaces designed for your comfort and relaxation</p>
+        </div>
+        
+        <!-- Mouse Scroll Indicator -->
+        <div class="hero-scroll">
+            <div class="mouse-scroll"></div>
+        </div>
+    </section>
+    
+    <!-- Rooms Overview Section -->
+    <section class="section section-cream" id="rooms-overview">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Our Collection</span>
+                <h2>Choose Your Perfect Room</h2>
+                <p>From cozy standard rooms to spacious executive suites, we offer accommodations to suit every traveler's needs and budget.</p>
+            </div>
+            
+            <div class="rooms-grid">
+                <!-- Standard Room -->
+                <div class="room-card reveal reveal-delay-1" id="standard">
+                    <div class="room-image img-loading">
+                        <img src="images/room-standard.jpg" alt="Standard Room at Capital Resort Inn" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                        <span class="room-badge">Popular</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Standard Room</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> 1 Double Bed</span>
+                            <span><i class="fas fa-expand"></i> 25 m²</span>
+                        </div>
+                        <div class="room-price">From $45<span>/night</span></div>
+                        <p>Our comfortable Standard Room offers everything you need for a pleasant stay. Featuring a cozy double bed, modern amenities, and an en-suite wet room.</p>
+                        <div class="room-features">
+                            <span class="room-feature"><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                            <span class="room-feature"><i class="fas fa-tv"></i> Flat-screen TV</span>
+                            <span class="room-feature"><i class="fas fa-bath"></i> En-suite</span>
+                            <span class="room-feature"><i class="fas fa-fan"></i> Ceiling Fan</span>
+                        </div>
+                        <a href="contact.html?room=standard#booking" class="btn btn-primary btn-small">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Deluxe Room -->
+                <div class="room-card reveal reveal-delay-2" id="deluxe">
+                    <div class="room-image img-loading">
+                        <img src="images/room-deluxe.jpg" alt="Deluxe Room at Capital Resort Inn" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                        <span class="room-badge">Best Value</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Deluxe Room</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fas fa-expand"></i> 35 m²</span>
+                        </div>
+                        <div class="room-price">From $65<span>/night</span></div>
+                        <p>Upgrade your experience with our Deluxe Room featuring a plush king bed, air conditioning, and beautiful garden views for a truly relaxing stay.</p>
+                        <div class="room-features">
+                            <span class="room-feature"><i class="fas fa-snowflake"></i> A/C</span>
+                            <span class="room-feature"><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                            <span class="room-feature"><i class="fas fa-tv"></i> Flat-screen TV</span>
+                            <span class="room-feature"><i class="fas fa-tree"></i> Garden View</span>
+                        </div>
+                        <a href="contact.html?room=deluxe#booking" class="btn btn-primary btn-small">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Executive Suite -->
+                <div class="room-card reveal reveal-delay-3" id="suite">
+                    <div class="room-image img-loading">
+                        <img src="images/room-suite.jpg" alt="Executive Suite at Capital Resort Inn" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                        <span class="room-badge">Premium</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Executive Suite</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 4 Guests</span>
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-expand"></i> 55 m²</span>
+                        </div>
+                        <div class="room-price">From $95<span>/night</span></div>
+                        <p>Our spacious Executive Suite offers the ultimate luxury experience with a separate living area, private balcony, and premium amenities for families or extended stays.</p>
+                        <div class="room-features">
+                            <span class="room-feature"><i class="fas fa-snowflake"></i> A/C</span>
+                            <span class="room-feature"><i class="fas fa-couch"></i> Living Area</span>
+                            <span class="room-feature"><i class="fas fa-wine-bottle"></i> Mini Bar</span>
+                            <span class="room-feature"><i class="fas fa-umbrella-beach"></i> Balcony</span>
+                        </div>
+                        <a href="contact.html?room=suite#booking" class="btn btn-primary btn-small">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Room Comparison Section -->
+    <section class="section" id="comparison">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Compare</span>
+                <h2>Room Features Comparison</h2>
+                <p>Find the perfect room that matches your needs</p>
+            </div>
+            
+            <div class="reveal" style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; margin-top: 2rem;">
+                    <thead>
+                        <tr style="background: var(--secondary-navy); color: white;">
+                            <th style="padding: 1.5rem; text-align: left; font-family: var(--font-primary); font-size: 1.25rem;">Features</th>
+                            <th style="padding: 1.5rem; text-align: center; font-family: var(--font-primary); font-size: 1.25rem;">Standard</th>
+                            <th style="padding: 1.5rem; text-align: center; font-family: var(--font-primary); font-size: 1.25rem;">Deluxe</th>
+                            <th style="padding: 1.5rem; text-align: center; font-family: var(--font-primary); font-size: 1.25rem;">Executive Suite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid var(--border-light);">
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-expand" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Room Size</td>
+                            <td style="padding: 1rem; text-align: center;">25 m²</td>
+                            <td style="padding: 1rem; text-align: center;">35 m²</td>
+                            <td style="padding: 1rem; text-align: center;">55 m²</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-light); background: var(--bg-secondary);">
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-bed" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Bed Type</td>
+                            <td style="padding: 1rem; text-align: center;">Double</td>
+                            <td style="padding: 1rem; text-align: center;">King</td>
+                            <td style="padding: 1rem; text-align: center;">King + Single</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-light);">
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-user" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Max Guests</td>
+                            <td style="padding: 1rem; text-align: center;">2</td>
+                            <td style="padding: 1rem; text-align: center;">2</td>
+                            <td style="padding: 1rem; text-align: center;">4</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-light); background: var(--bg-secondary);">
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-snowflake" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Air Conditioning</td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-times" style="color: #ccc;"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-light);">
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-wifi" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Free Wi-Fi</td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-light); background: var(--bg-secondary);">
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-tv" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Flat-screen TV</td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-light);">
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-coffee" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Coffee/Tea Maker</td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-light); background: var(--bg-secondary);">
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-wine-bottle" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Mini Bar</td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-times" style="color: #ccc;"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-light);">
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-couch" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Living Area</td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-times" style="color: #ccc;"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-times" style="color: #ccc;"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-light); background: var(--bg-secondary);">
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-umbrella-beach" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Balcony</td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-times" style="color: #ccc;"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 1rem 1.5rem;"><i class="fas fa-concierge-bell" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> Room Service</td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                            <td style="padding: 1rem; text-align: center;"><i class="fas fa-check" style="color: var(--accent-sage);"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Hotel Policies Section -->
+    <section class="section section-cream" id="policies">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Information</span>
+                <h2>Hotel Policies</h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Check-in / Check-out</h3>
+                    <p><strong>Check-in:</strong> From 14:00 (2:00 PM)<br>
+                    <strong>Check-out:</strong> Until 11:00 (11:00 AM)<br>
+                    Early check-in and late check-out available upon request, subject to availability.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Payment & Cancellation</h3>
+                    <p>We accept all major credit cards and cash payments. Cancellation policies vary by rate type. Please refer to your booking confirmation for specific terms.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <h3>Pet Policy</h3>
+                    <p>Unfortunately, we do not allow pets in our hotel rooms. Service animals are always welcome with proper documentation.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-smoking-ban"></i>
+                    </div>
+                    <h3>Smoking Policy</h3>
+                    <p>All rooms are non-smoking. Designated smoking areas are available in outdoor spaces throughout the property.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-5">
+                    <div class="feature-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3>Child Policy</h3>
+                    <p>Children of all ages are welcome. Extra beds and cribs available upon request. Kids' pool area for family enjoyment.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Internet Access</h3>
+                    <p>Complimentary high-speed Wi-Fi is available throughout the hotel premises for all guests.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="section section-dark" style="background: linear-gradient(rgba(26, 31, 46, 0.9), rgba(26, 31, 46, 0.9)), url('images/room-suite.jpg') center/cover fixed;">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Special Offer</span>
+                <h2 class="text-light" style="margin-bottom: 1.5rem;">Book Direct & Save</h2>
+                <p class="text-light" style="max-width: 600px; margin: 0 auto 2rem;">Get the best rates when you book directly with us. Enjoy exclusive perks including complimentary breakfast and room upgrades.</p>
+                <a href="contact.html#booking" class="btn btn-primary btn-large">Book Now</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Capital Resort Inn" class="footer-logo">
+                    <p>Experience the perfect blend of luxury, comfort, and authentic Sri Lankan hospitality in the heart of Monaragala.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="wedding.html">Weddings</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Room Service</a></li>
+                        <li><a href="#">Spa & Wellness</a></li>
+                        <li><a href="#">Event Planning</a></li>
+                        <li><a href="#">Airport Transfer</a></li>
+                        <li><a href="#">Tour Packages</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Bibila Road, Hulandawa, Monaragala 91000, Sri Lanka</p>
+                    <p><i class="fas fa-phone"></i> +94 77 616 6222</p>
+                    <p><i class="fas fa-envelope"></i> info@capitalresortinn.com</p>
+                    <p><i class="fas fa-clock"></i> Check-in: 14:00 | Check-out: 11:00</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Capital Resort Inn. All rights reserved.</p>
+                </div>
+                <div class="footer-payment">
+                    <div class="payment-icon"><i class="fab fa-cc-visa"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-mastercard"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-amex"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-paypal"></i></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/94776166222" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+</body>
+</html>

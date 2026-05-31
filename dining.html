@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience exquisite dining at Capital Resort Inn. Enjoy authentic Sri Lankan cuisine and international dishes at our restaurant and bar in Monaragala.">
+    <meta name="keywords" content="Capital Resort Inn dining, Sri Lankan cuisine, hotel restaurant Monaragala, bar">
+    <meta name="author" content="Capital Resort Inn">
+    <meta name="robots" content="index, follow">
+    
+    <title>Dining & Facilities | Capital Resort Inn - Monaragala, Sri Lanka</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Preload Critical Assets -->
+    <link rel="preload" as="image" href="images/logo.png">
+    <link rel="preload" as="image" href="images/restaurant.jpg">
+
+    <!-- Deferred Custom Script -->
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <!-- Preloader with Hotel Symbol -->
+    <div class="preloader">
+        <div class="preloader-logo">
+            <img src="images/logo.png" alt="Capital Resort Inn Logo">
+        </div>
+        <div class="preloader-symbol">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 85 L50 55 M50 55 Q30 45 25 30 Q35 40 50 45 Q65 40 75 30 Q70 45 50 55 M50 45 Q35 35 30 20 Q40 32 50 38 Q60 32 70 20 Q65 35 50 45 M50 38 Q40 28 38 15 Q45 25 50 30 Q55 25 62 15 Q60 28 50 38"/>
+                <ellipse cx="50" cy="88" rx="12" ry="4"/>
+            </svg>
+        </div>
+        <div class="preloader-progress">
+            <div class="preloader-progress-bar"></div>
+        </div>
+        <div class="preloader-text">Loading Experience</div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <img src="images/logo.png" alt="Capital Resort Inn">
+            </a>
+            
+            <ul class="navbar-nav" role="menubar">
+                <li role="none"><a href="index.html" class="nav-link" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="rooms.html" class="nav-link" role="menuitem">Rooms & Suites</a></li>
+                <li role="none"><a href="wedding.html" class="nav-link" role="menuitem">Weddings</a></li>
+                <li role="none"><a href="dining.html" class="nav-link active" role="menuitem">Dining</a></li>
+                <li role="none"><a href="gallery.html" class="nav-link" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+            
+            <a href="contact.html#booking" class="navbar-cta">Book Now</a>
+            
+            <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 70vh;">
+        <div class="hero-bg" id="hero-bg" style="background-image: url('images/restaurant.jpg');"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <span class="hero-subtitle">Culinary Delights</span>
+            <h1 class="hero-title">Dining & <span>Facilities</span></h1>
+            <p class="hero-description">Savor the flavors of Sri Lanka and beyond</p>
+        </div>
+        
+        <!-- Mouse Scroll Indicator -->
+        <div class="hero-scroll">
+            <div class="mouse-scroll"></div>
+        </div>
+    </section>
+    
+    <!-- Restaurant Section -->
+    <section class="section section-cream" id="restaurant">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content reveal-left">
+                    <span class="section-subtitle">Our Restaurant</span>
+                    <h2>A Culinary Journey</h2>
+                    <p>At Capital Resort Inn, we believe that dining is an essential part of your travel experience. Our restaurant offers a delightful fusion of authentic Sri Lankan flavors and international cuisine, prepared with the freshest local ingredients.</p>
+                    <p>Start your day with our sumptuous breakfast buffet featuring Sri Lankan specialties like hoppers, string hoppers, and fresh tropical fruits, alongside continental favorites. For lunch and dinner, our menu showcases the best of local and international dishes.</p>
+                    <p>Our talented chefs take pride in creating memorable dining experiences, whether you're enjoying a romantic dinner for two or a family feast.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-counter="50" data-suffix="+">0</div>
+                            <div class="stat-label">Menu Items</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-counter="20" data-suffix="+">0</div>
+                            <div class="stat-label">Sri Lankan Dishes</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-counter="100" data-suffix="%">0</div>
+                            <div class="stat-label">Fresh Ingredients</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-images reveal-right">
+                    <div class="about-image-main img-loading">
+                        <img src="images/gallery-5.jpg" alt="Sri Lankan breakfast spread" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="about-image-secondary img-loading">
+                        <img src="images/gallery-6.jpg" alt="Breakfast on balcony" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="about-image-secondary img-loading">
+                        <img src="images/spa.jpg" alt="Wellness experience" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Menu Highlights Section -->
+    <section class="section" id="menu">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Our Menu</span>
+                <h2>Signature Dishes</h2>
+                <p>Explore our chef's specially curated selection of must-try dishes</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Sri Lankan Curry Feast</h3>
+                    <p>Experience the authentic flavors of Sri Lanka with our signature curry platter featuring rice, dhal, vegetable curry, chicken or fish curry, and papadums.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <h3>Fresh Seafood Grill</h3>
+                    <p>Enjoy the catch of the day, perfectly grilled and served with seasonal vegetables and your choice of sauce. Sourced fresh from local fishermen.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Vegetarian Delights</h3>
+                    <p>Our extensive vegetarian menu features traditional Sri Lankan plant-based dishes, fresh salads, and international vegetarian favorites.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <h3>Breakfast Specials</h3>
+                    <p>Start your day with our famous Sri Lankan breakfast - hoppers, string hoppers, or try our Western-style breakfast with eggs, bacon, and toast.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-5">
+                    <div class="feature-icon">
+                        <i class="fas fa-cocktail"></i>
+                    </div>
+                    <h3>Tropical Cocktails</h3>
+                    <p>Refresh yourself with our selection of tropical cocktails, fresh fruit juices, and traditional Sri Lankan beverages like king coconut water.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Dessert Selection</h3>
+                    <p>Indulge in our homemade desserts including watalappan (Sri Lankan custard), fresh fruit salads, and international sweet treats.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Dining Options Section -->
+    <section class="section section-dark" id="dining-options">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Services</span>
+                <h2>Dining Options</h2>
+                <p class="text-light">Choose how you'd like to enjoy your meals</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Table Service</h3>
+                    <p>Enjoy a fine dining experience in our elegant restaurant with attentive table service and a warm, welcoming atmosphere.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Buffet Dinner</h3>
+                    <p>Our evening buffet offers a wide variety of dishes, allowing you to sample multiple flavors and cuisines in one sitting.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>Room Service</h3>
+                    <p>Prefer to dine in the comfort of your room? Our 24-hour room service brings delicious meals directly to your door.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Breakfast Buffet</h3>
+                    <p>Start your day right with our extensive breakfast buffet featuring Sri Lankan and international options (available at extra charge).</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-5">
+                    <div class="feature-icon">
+                        <i class="fas fa-wine-glass-alt"></i>
+                    </div>
+                    <h3>Bar & Lounge</h3>
+                    <p>Unwind at our bar with a selection of local and imported beverages, cocktails, and light snacks in a relaxed setting.</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Private Dining</h3>
+                    <p>Celebrate special occasions with our private dining options, perfect for romantic dinners, family gatherings, or corporate events.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Bar Section -->
+    <section class="section section-cream" id="bar">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images reveal-left">
+                    <div class="about-image-main img-loading">
+                        <img src="images/gallery-2.jpg" alt="Hotel bar interior" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="about-image-secondary img-loading">
+                        <img src="images/pool.jpg" alt="Poolside bar" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                    <div class="about-image-secondary img-loading">
+                        <img src="images/gallery-6.jpg" alt="Evening drinks" loading="lazy" onload="this.parentElement.classList.add('img-loaded')">
+                    </div>
+                </div>
+                
+                <div class="about-content reveal-right">
+                    <span class="section-subtitle">The Bar</span>
+                    <h2>Relax & Unwind</h2>
+                    <p>After a day of exploring the cultural wonders of Monaragala, there's no better place to unwind than at our hotel bar. With its cozy ambiance and extensive drink menu, it's the perfect spot to relax and socialize.</p>
+                    <p>Our skilled bartenders craft delicious cocktails using fresh local ingredients, from classic favorites to innovative creations inspired by Sri Lankan flavors. We also offer a curated selection of local and international beers, wines, and spirits.</p>
+                    <p>Enjoy your drinks at the bar, by the pool, or in the comfort of our lounge area while taking in the beautiful views of our tropical gardens.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-counter="30" data-suffix="+">0</div>
+                            <div class="stat-label">Cocktails</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-counter="50" data-suffix="+">0</div>
+                            <div class="stat-label">Beverages</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-counter="18" data-suffix="+">0</div>
+                            <div class="stat-label">Happy Hours</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Operating Hours Section -->
+    <section class="section" id="hours">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Information</span>
+                <h2>Operating Hours</h2>
+            </div>
+            
+            <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Breakfast</h3>
+                    <p><strong>Daily:</strong> 6:30 AM - 10:00 AM<br>
+                    Buffet and à la carte options available<br>
+                    Extra charge applies</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <h3>Lunch</h3>
+                    <p><strong>Daily:</strong> 12:00 PM - 3:00 PM<br>
+                    À la carte menu<br>
+                    Table service available</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h3>Dinner</h3>
+                    <p><strong>Daily:</strong> 7:00 PM - 10:00 PM<br>
+                    Buffet and à la carte options<br>
+                    Table service available</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-cocktail"></i>
+                    </div>
+                    <h3>Bar</h3>
+                    <p><strong>Daily:</strong> 10:00 AM - 11:00 PM<br>
+                    Happy Hour: 5:00 PM - 7:00 PM<br>
+                    Poolside service available</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-5">
+                    <div class="feature-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>Room Service</h3>
+                    <p><strong>24 Hours</strong><br>
+                    Full menu available<br>
+                    Limited menu 11:00 PM - 6:00 AM</p>
+                </div>
+                
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-swimming-pool"></i>
+                    </div>
+                    <h3>Poolside Service</h3>
+                    <p><strong>Daily:</strong> 9:00 AM - 6:00 PM<br>
+                    Snacks and beverages<br>
+                    Towel service included</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="section section-dark" style="background: linear-gradient(rgba(26, 31, 46, 0.9), rgba(26, 31, 46, 0.9)), url('images/gallery-5.jpg') center/cover fixed;">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Reserve Your Table</span>
+                <h2 class="text-light" style="margin-bottom: 1.5rem;">Dine With Us</h2>
+                <p class="text-light" style="max-width: 600px; margin: 0 auto 2rem;">Experience the finest culinary delights in Monaragala. Contact us to reserve your table or inquire about special dining arrangements.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Make a Reservation</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Capital Resort Inn" class="footer-logo">
+                    <p>Experience the perfect blend of luxury, comfort, and authentic Sri Lankan hospitality in the heart of Monaragala.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="wedding.html">Weddings</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Room Service</a></li>
+                        <li><a href="#">Spa & Wellness</a></li>
+                        <li><a href="#">Event Planning</a></li>
+                        <li><a href="#">Airport Transfer</a></li>
+                        <li><a href="#">Tour Packages</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Bibila Road, Hulandawa, Monaragala 91000, Sri Lanka</p>
+                    <p><i class="fas fa-phone"></i> +94 77 616 6222</p>
+                    <p><i class="fas fa-envelope"></i> info@capitalresortinn.com</p>
+                    <p><i class="fas fa-clock"></i> Check-in: 14:00 | Check-out: 11:00</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Capital Resort Inn. All rights reserved.</p>
+                </div>
+                <div class="footer-payment">
+                    <div class="payment-icon"><i class="fab fa-cc-visa"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-mastercard"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-amex"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-paypal"></i></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/94776166222" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+</body>
+</html>
